@@ -1,5 +1,8 @@
 # AI & Data Scientist
 
+![currently learning ML/DL](https://img.shields.io/badge/currently_learning-ML/DL-blue)
+![I like banana](https://img.shields.io/badge/I_Like-Banana-yellow)
+
 Hi! I'm an **AI & Data Scientist** with a strong interest in Artificial Intelligence, Data Science, and Software Engineering. I also have knowledge and experience in programming, data analytics, database management, and DevOps.
 
 I'm passionate about advancing science and technology to serve humanity and improve the quality of life.
